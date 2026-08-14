@@ -1,0 +1,24 @@
+Shree Nathan Power & Construction — website (HTML)
+
+1. Unzip this folder if needed.
+2. Double-click index.html
+   (or right-click → Open with → Chrome / Edge / Firefox)
+
+All pages are plain HTML. No server or Node.js is required.
+Internet is only needed for the Google Map on the Contact page and WhatsApp/social links.
+
+Pages:
+- index.html                 Home
+- about.html                 About Us
+- products-services.html     Products & Services
+- electrical-panels.html     Electrical Panels
+- ups-power-backup.html      UPS & Power Backup
+- industrial-electrical.html Industrial Electrical
+- construction.html          Construction
+- ht-power-transmission.html HT Power Transmission
+- gallery.html               Gallery
+- projects.html              Projects
+- why-choose-us.html         Why Choose Us
+- testimonials.html          Testimonials
+- contact.html               Contact
+- enquiry.html               Get a Quote
